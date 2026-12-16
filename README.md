@@ -5,6 +5,7 @@ Backend developer working with:
 - Elixir
 - Phoenix Framework
 - PostgreSQL
+- Claude Pro
 
 ## Current Work
 Working on Radicon ROME Project.
@@ -13,6 +14,7 @@ Working on Radicon ROME Project.
 - Software architecture
 - Scalable backend systems
 - Automation
+- AI
 <!--
 **OngJiaLe/OngJiaLe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
