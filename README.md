@@ -1,31 +1,5 @@
 # Hi, I'm Jay 👋
 
-Backend developer working with:
+Backend developer working with Elixir, Phoenix and PostgreSQL.
 
-- Elixir
-- Phoenix Framework
-- PostgreSQL
-- Claude Pro
-
-## Current Work
-Working on Radicon ROME Project.
-
-## Interests
-- Software architecture
-- Scalable backend systems
-- Automation
-- AI
-<!--
-**OngJiaLe/OngJiaLe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+See my work: https://ongjiale.github.io
